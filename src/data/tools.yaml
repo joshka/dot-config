@@ -55,6 +55,11 @@
   paths: [".config/goreleaser.yml", ".config/goreleaser.yaml"]
   reference: "https://goreleaser.com/customization/"
 
+- name: "hk"
+  description: "Git hooks and project lints"
+  paths: [".config/hk.pkl", ".config/hk.local.pkl"]
+  reference: "https://hk.jdx.dev/configuration.html"
+
 - name: "Insta / cargo-insta"
   description: "Snapshot testing"
   paths: [".config/insta.yaml"]
@@ -65,6 +70,12 @@
   paths: [".config/lefthook.yml"]
   reference: "https://lefthook.dev/configuration/"
   note: "Also accepts YAML, TOML, JSON and JSONC variants."
+
+- name: "marklint"
+  description: "HTML and Vue/Angular template linting"
+  paths: [".config/marklint.json"]
+  reference: "https://github.com/Marcisbee/marklint/blob/master/src/index.js"
+  note: "Only looks in `.config/`; there is no root config file."
 
 - name: "Mill"
   description: "JVM build tooling"
@@ -119,6 +130,12 @@
   paths: [".config/rumdl.toml"]
   reference: "https://github.com/rvben/rumdl/blob/main/docs/configuration/index.md"
 
+- name: "ryl"
+  description: "YAML linting and formatting"
+  paths: [".config/ryl.toml", ".config/.ryl.toml"]
+  reference: "https://github.com/owenlamont/ryl/blob/main/docs/getting-started/quickstart.md"
+  note: "Relative paths in the config resolve from the project root, not `.config/`."
+
 - name: "semantic-release"
   description: "Automated versioning and publishing"
   paths: [".config/releaserc.json", ".config/releaserc.yaml"]
@@ -141,3 +158,9 @@
   description: "TOML formatting and linting"
   paths: [".config/tombi.toml"]
   reference: "https://tombi-toml.github.io/tombi/docs/configuration/"
+
+- name: "Vue Mess Detector"
+  description: "Vue and Nuxt code smell detection"
+  paths: [".config/vue-mess-detector.json"]
+  reference: "https://github.com/rrd108/vue-mess-detector/blob/main/src/helpers/getConfig.ts"
+  note: "Prefers `.config/` and warns when the config is in the project root."
